@@ -58,6 +58,6 @@ Please report bugs or ask questions in the public issue tracker:
 - [Open an issue](https://github.com/sddzlsc/gelka-legal/issues/new)
 - [Existing issues](https://github.com/sddzlsc/gelka-legal/issues)
 
-Include your iPhone/iPad model, iOS version, app version, the file type, and a screenshot or sample sheet when possible. Do not upload private or sensitive data to public issues.
+Include your iPhone model, iOS version, app version, the file type, and a screenshot or sample sheet when possible. Do not upload private or sensitive data to public issues.
 
 隐私政策 / Privacy Policy: [PRIVACY.md](https://github.com/sddzlsc/gelka-legal/blob/main/PRIVACY.md)
