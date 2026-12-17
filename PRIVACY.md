@@ -4,7 +4,7 @@
 
 ## English
 
-Gelka is a local-first spreadsheet card editor for iPhone and iPad. We designed it so that using a spreadsheet never requires creating an account or sending a file to anyone.
+Gelka is a local-first spreadsheet card editor for iPhone. We designed it so that using a spreadsheet never requires creating an account or sending a file to anyone.
 
 ### What we collect
 
@@ -46,7 +46,7 @@ Questions or requests about privacy can be filed at the public issue tracker:
 
 ## 简体中文
 
-格卡（Gelka）是一款本地优先的 iPhone / iPad 表格卡片编辑器。我们的设计目标是：使用表格时无需注册账号，也无需把文件发送给任何人。
+格卡（Gelka）是一款本地优先的 iPhone 表格卡片编辑器。我们的设计目标是：使用表格时无需注册账号，也无需把文件发送给任何人。
 
 ### 我们收集什么
 
